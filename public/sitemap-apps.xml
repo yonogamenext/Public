@@ -1,9 +1,23 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
+    <loc>https://my.yonogamenext.com/app/new-app</loc>
+    <lastmod>2026-12-26T07:57:30+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://res.cloudinary.com/rfzlezsq/image/upload/f_auto,q_auto,w_800/v1798281212/ee9nxlf4rlp5dystvred.png</image:loc>
+      <image:title>New App</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://my.yonogamenext.com/app/fuck-you-nuramin</loc>
     <lastmod>2026-12-26T07:29:40+00:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://res.cloudinary.com/rfzlezsq/image/upload/f_auto,q_auto,w_800/v1798281212/ee9nxlf4rlp5dystvred.png</image:loc>
+      <image:title>Fuck you Nuramin 🖕🖕🖕</image:title>
+    </image:image>
   </url>
 </urlset>
