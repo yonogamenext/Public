@@ -35,6 +35,7 @@ export interface GlobalSettings {
   report_removal_content?: string;
   important_notice?: string;
   categories: string[];
+  category_metadata?: Record<string, { meta_title?: string; meta_description?: string; heading?: string; description?: string }>;
   banners: Banner[];
   last_updated?: string;
   secure_index_title?: string;
@@ -76,6 +77,10 @@ export interface GlobalSettings {
   news_meta_description?: string;
   videos_meta_title?: string;
   videos_meta_description?: string;
+  categories_meta_title?: string;
+  categories_meta_description?: string;
+  new_apps_meta_title?: string;
+  new_apps_meta_description?: string;
 }
 
 export interface NewsItem {
@@ -186,7 +191,53 @@ export interface VideoItem {
   is_draft?: boolean;
 }
 
-export const mockApps: any[] = [];
+export const mockApps: any[] = [
+  {
+    "safety_status": "Verified",
+    "developer": "Admin",
+    "rating": 5,
+    "red_box_msg": "",
+    "icon_url": "",
+    "review_count": 0,
+    "screenshots": [],
+    "file_size": "Unknown",
+    "seo_keywords": "",
+    "target_region": "",
+    "release_notes": "",
+    "og_image_url": "",
+    "faqs": [],
+    "screenshots_json": "[]",
+    "reviews": 0,
+    "faqs_json": "[]",
+    "publish_date": "",
+    "description_html": "",
+    "custom_admin_box_heading": "",
+    "idea_box_msg": "",
+    "video_url": "",
+    "id": "x069yn7e8",
+    "is_new": true,
+    "seo_title": "",
+    "yellow_box_msg": "",
+    "features_html": "",
+    "created_at": "2026-12-26T07:29:36.535Z",
+    "category": "General",
+    "is_hot": false,
+    "canonical_url": "/app/fuck-you-nuramin",
+    "slug": "fuck-you-nuramin",
+    "seo_description": "",
+    "sync_to_public": true,
+    "serial_number": 1,
+    "is_coming_soon": false,
+    "name": "Fuck you Nuramin 🖕🖕🖕",
+    "meta_title": "",
+    "updated_at": "2026-12-26T07:29:40.229Z",
+    "custom_admin_box_html": "",
+    "version": "1.0",
+    "meta_description": "",
+    "has_secure_link": false,
+    "link_configured": false
+  }
+];
 
 export const saveMockApps = (apps: any[]) => {
   try {
@@ -198,7 +249,7 @@ export const saveMockApps = (apps: any[]) => {
 };
 
 export const mockSettings: any = {
-  "site_title": "",
+  "site_title": "YonoGameNext",
   "meta_description": "",
   "logo_url": "",
   "favicon_url": "",
@@ -210,40 +261,78 @@ export const mockSettings: any = {
   "ticker_text": "",
   "animations_enabled": true,
   "categories": [],
+  "category_metadata": {},
   "banners": [],
   "quick_links": [],
   "website_faqs": [],
   "developers": [],
-  "site_description": "",
-  "site_tagline": "",
-  "primary_color": "#10b981",
-  "contact_email": "",
-  "telegram_url": "",
-  "youtube_url": "",
-  "twitter_url": "",
-  "facebook_url": "",
-  "instagram_url": "",
-  "footer_text": "",
-  "copyright_text": "",
-  "seo_title": "",
-  "seo_description": "",
-  "seo_keywords": "",
-  "og_image": "",
-  "custom_head_scripts": "",
-  "maintenance_mode": false,
-  "last_updated": "",
-  "site_name": "",
-  "canonical_domain": "",
-  "privacy_content": "",
-  "terms_content": "",
-  "responsibility_content": "",
-  "report_removal_content": "",
-  "important_notice": "",
-  "about_content": "",
-  "disclaimer_heading": "",
+  "contact_telegram_warning": "",
+  "hero_title_style": "modern",
+  "faq_meta_title": "",
+  "ethics_meta_description": "",
+  "contact_meta_title": "",
+  "terms_meta_title": "",
+  "cloudinary_cloud_name": "rfzlezsq",
   "ethics_heading": "",
+  "news_meta_description": "",
+  "developers_meta_title": "",
+  "videos_meta_description": "",
+  "faq_meta_description": "",
+  "ethics_meta_title": "",
+  "about_content": "",
+  "responsibility_content": "",
+  "important_notice_heading": "",
+  "hero_title_visible": true,
+  "categories_meta_description": "",
+  "contact_meta_description": "",
+  "terms_meta_description": "",
+  "disclaimer_heading": "",
+  "disclaimer_meta_title": "",
+  "categories_meta_title": "",
+  "hero_title_color": "classic-dark",
+  "responsibility_meta_title": "",
+  "new_apps_meta_description": "",
+  "notice_meta_description": "",
+  "last_updated": "2026-12-26T07:33:57.263Z",
+  "report_removal_meta_description": "",
+  "terms_content": "",
+  "about_meta_description": "",
+  "report_removal_content": "",
+  "responsibility_meta_description": "",
+  "social_links": {
+    "linkedin": "",
+    "facebook": "",
+    "youtube": "",
+    "instagram": "",
+    "twitter": ""
+  },
+  "disclaimer_meta_description": "",
+  "privacy_content": "",
+  "important_notice": "",
+  "cloudinary_upload_preset": "uploads",
+  "contact_directory_disclaimer_text": "",
+  "hero_title_animation": "fade-in",
+  "privacy_meta_title": "",
+  "new_apps_meta_title": "",
+  "videos_meta_title": "",
+  "privacy_meta_description": "",
+  "gemini_model": "gemini-2.5-flash",
+  "news_meta_title": "",
+  "about_meta_title": "",
+  "notice_meta_title": "",
+  "developers_meta_description": "",
+  "contact_response_time_text": "",
+  "report_removal_meta_title": "",
+  "secure_index_subtitle": "",
+  "canonical_domain": "",
   "portal_heading": "",
-  "important_notice_heading": ""
+  "seo_title": "",
+  "trending_searches": "",
+  "seo_keywords": "",
+  "hero_title_text": "",
+  "hero_title_subtitle": "",
+  "secure_index_title": "",
+  "ga_tracking_id": ""
 };
 
 export const saveMockSettings = (settings: any) => {
