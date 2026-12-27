@@ -1,6 +1,76 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
+    <loc>https://my.yonogamenext.com/app/yono-rummy</loc>
+    <lastmod>2026-12-27T08:42:57+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://res.cloudinary.com/rfzlezsq/image/upload/f_auto,q_auto,w_800/v1798360744/ordigwucaud9coevnvi0.webp</image:loc>
+      <image:title>YONO RUMMY</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://my.yonogamenext.com/app/yono-games</loc>
+    <lastmod>2026-12-27T08:35:17+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://res.cloudinary.com/rfzlezsq/image/upload/f_auto,q_auto,w_800/v1798360327/b7evlj2vsuwk6c9medzv.webp</image:loc>
+      <image:title>YONO GAMES</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://my.yonogamenext.com/app/gold-rummy</loc>
+    <lastmod>2026-12-27T08:29:41+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://res.cloudinary.com/rfzlezsq/image/upload/f_auto,q_auto,w_800/v1798359463/ccm5uyxg9vupihpky2sm.webp</image:loc>
+      <image:title>GOLD RUMMY</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://my.yonogamenext.com/app/777-game</loc>
+    <lastmod>2026-12-27T07:51:46+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://res.cloudinary.com/rfzlezsq/image/upload/f_auto,q_auto,w_800/v1798357691/z2f4uhsocqlb03gocfar.webp</image:loc>
+      <image:title>777 GAME</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://my.yonogamenext.com/app/789-jackports</loc>
+    <lastmod>2026-12-27T07:46:37+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://res.cloudinary.com/rfzlezsq/image/upload/f_auto,q_auto,w_800/v1798357209/acgf0eihitbgq3v7wrmu.webp</image:loc>
+      <image:title>789 JACKPORTS</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://my.yonogamenext.com/app/rummy-ludo</loc>
+    <lastmod>2026-12-27T07:36:30+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://res.cloudinary.com/rfzlezsq/image/upload/f_auto,q_auto,w_800/v1798356547/tbcxx4sdw1adxhl4gia7.webp</image:loc>
+      <image:title>RUMMY LUDO</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://my.yonogamenext.com/app/maha-games</loc>
+    <lastmod>2026-12-27T07:27:39+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://res.cloudinary.com/rfzlezsq/image/upload/f_auto,q_auto,w_800/v1798356102/qig69ykzk34ihqlbnfno.webp</image:loc>
+      <image:title>MAHA GAMES</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://my.yonogamenext.com/app/share-slots</loc>
     <lastmod>2026-12-27T04:49:45+00:00</lastmod>
     <changefreq>weekly</changefreq>
