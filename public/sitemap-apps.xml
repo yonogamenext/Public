@@ -1,6 +1,46 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
+    <loc>https://my.yonogamenext.com/app/share-slots</loc>
+    <lastmod>2026-12-27T04:49:45+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://res.cloudinary.com/rfzlezsq/image/upload/f_auto,q_auto,w_800/v1798342440/wpqbeycbory24wcmstjj.webp</image:loc>
+      <image:title>SHARE SLOTS</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://my.yonogamenext.com/app/yono-vip</loc>
+    <lastmod>2026-12-27T04:49:28+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://res.cloudinary.com/rfzlezsq/image/upload/f_auto,q_auto,w_800/v1798343000/x94dstspmhes675xcpzn.webp</image:loc>
+      <image:title>YONO VIP</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://my.yonogamenext.com/app/love-rummy</loc>
+    <lastmod>2026-12-27T04:49:11+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://res.cloudinary.com/rfzlezsq/image/upload/f_auto,q_auto,w_800/v1798341593/vg3l1qgx2pxgjvezc55k.webp</image:loc>
+      <image:title>LOVE RUMMY</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://my.yonogamenext.com/app/slots-winnr</loc>
+    <lastmod>2026-12-27T04:48:56+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://res.cloudinary.com/rfzlezsq/image/upload/f_auto,q_auto,w_800/v1798307104/h6bzrh5akuzxllkj8dp4.webp</image:loc>
+      <image:title>SLOTS WINNR</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://my.yonogamenext.com/app/dhan-game</loc>
     <lastmod>2026-12-27T04:01:41+00:00</lastmod>
     <changefreq>daily</changefreq>
@@ -21,36 +61,6 @@
     </image:image>
   </url>
   <url>
-    <loc>https://my.yonogamenext.com/app/love-rummy</loc>
-    <lastmod>2026-12-27T03:47:52+00:00</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://res.cloudinary.com/rfzlezsq/image/upload/f_auto,q_auto,w_800/v1798341593/vg3l1qgx2pxgjvezc55k.webp</image:loc>
-      <image:title>LOVE RUMMY</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://my.yonogamenext.com/app/share-slots</loc>
-    <lastmod>2026-12-27T03:47:37+00:00</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://res.cloudinary.com/rfzlezsq/image/upload/f_auto,q_auto,w_800/v1798342440/wpqbeycbory24wcmstjj.webp</image:loc>
-      <image:title>SHARE SLOTS</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://my.yonogamenext.com/app/yono-vip</loc>
-    <lastmod>2026-12-27T03:47:23+00:00</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://res.cloudinary.com/rfzlezsq/image/upload/f_auto,q_auto,w_800/v1798343000/x94dstspmhes675xcpzn.webp</image:loc>
-      <image:title>YONO VIP</image:title>
-    </image:image>
-  </url>
-  <url>
     <loc>https://my.yonogamenext.com/app/spin-winner</loc>
     <lastmod>2026-12-27T02:44:43+00:00</lastmod>
     <changefreq>weekly</changefreq>
@@ -58,16 +68,6 @@
     <image:image>
       <image:loc>https://res.cloudinary.com/rfzlezsq/image/upload/f_auto,q_auto,w_800/v1798306659/ui3henhnbtgynjmqay45.webp</image:loc>
       <image:title>SPIN WINNER</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://my.yonogamenext.com/app/slots-winnr</loc>
-    <lastmod>2026-12-26T18:26:29+00:00</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://res.cloudinary.com/rfzlezsq/image/upload/f_auto,q_auto,w_800/v1798307104/h6bzrh5akuzxllkj8dp4.webp</image:loc>
-      <image:title>SLOTS WINNR</image:title>
     </image:image>
   </url>
   <url>
