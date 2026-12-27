@@ -1,6 +1,36 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
+    <loc>https://my.yonogamenext.com/app/ruimmy-888</loc>
+    <lastmod>2026-12-27T09:30:32+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://res.cloudinary.com/rfzlezsq/image/upload/f_auto,q_auto,w_800/v1798363048/lcwvkiokzdsjxkk3mmin.webp</image:loc>
+      <image:title>RUIMMY 888</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://my.yonogamenext.com/app/gogo-rummy</loc>
+    <lastmod>2026-12-27T09:15:37+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://res.cloudinary.com/rfzlezsq/image/upload/f_auto,q_auto,w_800/v1798362748/vqzollgmcyxebx3afxhf.webp</image:loc>
+      <image:title>GOGO RUMMY</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://my.yonogamenext.com/app/boss-rummy</loc>
+    <lastmod>2026-12-27T09:00:13+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://res.cloudinary.com/rfzlezsq/image/upload/f_auto,q_auto,w_800/v1798361748/ygxm4dxrm3txhp51lgjs.webp</image:loc>
+      <image:title>BOSS RUMMY</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://my.yonogamenext.com/app/yono-rummy</loc>
     <lastmod>2026-12-27T08:42:57+00:00</lastmod>
     <changefreq>weekly</changefreq>
