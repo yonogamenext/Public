@@ -1,6 +1,46 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
+    <loc>https://my.yonogamenext.com/app/rummy-91</loc>
+    <lastmod>2026-12-28T04:26:10+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://res.cloudinary.com/rfzlezsq/image/upload/f_auto,q_auto,w_800/v1798431662/g5vh8kcik3jbh2zhkccz.webp</image:loc>
+      <image:title>RUMMY 91</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://my.yonogamenext.com/app/rummy-77</loc>
+    <lastmod>2026-12-28T04:19:58+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://res.cloudinary.com/rfzlezsq/image/upload/f_auto,q_auto,w_800/v1798431403/pelwcskg3awh2ew4zunv.webp</image:loc>
+      <image:title>RUMMY 77</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://my.yonogamenext.com/app/win-rummy</loc>
+    <lastmod>2026-12-28T04:04:57+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://res.cloudinary.com/rfzlezsq/image/upload/f_auto,q_auto,w_800/v1798430217/tfwobmswb51swxffmhe5.webp</image:loc>
+      <image:title>WIN RUMMY</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://my.yonogamenext.com/app/yono-games</loc>
+    <lastmod>2026-12-27T13:36:56+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://res.cloudinary.com/rfzlezsq/image/upload/f_auto,q_auto,w_800/v1798360327/b7evlj2vsuwk6c9medzv.webp</image:loc>
+      <image:title>YONO GAMES</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://my.yonogamenext.com/app/jaiho-91</loc>
     <lastmod>2026-12-27T13:07:40+00:00</lastmod>
     <changefreq>daily</changefreq>
@@ -48,16 +88,6 @@
     <image:image>
       <image:loc>https://res.cloudinary.com/rfzlezsq/image/upload/f_auto,q_auto,w_800/v1798360744/ordigwucaud9coevnvi0.webp</image:loc>
       <image:title>YONO RUMMY</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://my.yonogamenext.com/app/yono-games</loc>
-    <lastmod>2026-12-27T12:48:53+00:00</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://res.cloudinary.com/rfzlezsq/image/upload/f_auto,q_auto,w_800/v1798360327/b7evlj2vsuwk6c9medzv.webp</image:loc>
-      <image:title>YONO GAMES</image:title>
     </image:image>
   </url>
   <url>
