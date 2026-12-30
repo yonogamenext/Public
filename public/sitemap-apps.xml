@@ -1,8 +1,168 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
+    <loc>https://my.yonogamenext.com/app/spin-crush</loc>
+    <lastmod>2026-12-30T13:12:10+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://res.cloudinary.com/rfzlezsq/image/upload/f_auto,q_auto,w_800/v1798604660/vju0zgf6v56hv3vw8nwu.webp</image:loc>
+      <image:title>SPIN CRUSH</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://my.yonogamenext.com/app/123-rummy</loc>
+    <lastmod>2026-12-30T13:09:24+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://res.cloudinary.com/rfzlezsq/image/upload/f_auto,q_auto,w_800/v1798604910/krwvdbpec6wq7klyeu7w.webp</image:loc>
+      <image:title>123 RUMMY</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://my.yonogamenext.com/app/bingo-101</loc>
+    <lastmod>2026-12-30T13:07:01+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://res.cloudinary.com/rfzlezsq/image/upload/f_auto,q_auto,w_800/v1798605160/kok1t4hcuws3un7yqzma.webp</image:loc>
+      <image:title>BINGO 101</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://my.yonogamenext.com/app/jaiho-arcade</loc>
+    <lastmod>2026-12-30T13:04:02+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://res.cloudinary.com/rfzlezsq/image/upload/f_auto,q_auto,w_800/v1798605448/ecav4kbdcxyv6avuh72k.webp</image:loc>
+      <image:title>JAIHO ARCADE</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://my.yonogamenext.com/app/rumble-rummy</loc>
+    <lastmod>2026-12-30T13:01:11+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://res.cloudinary.com/rfzlezsq/image/upload/f_auto,q_auto,w_800/v1798605734/dmtj6synrmebf7trnnna.webp</image:loc>
+      <image:title>RUMBLE RUMMY</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://my.yonogamenext.com/app/jaiho-slots</loc>
+    <lastmod>2026-12-30T12:58:03+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://res.cloudinary.com/rfzlezsq/image/upload/f_auto,q_auto,w_800/v1798606640/pssgffe548ady9ag9e6y.webp</image:loc>
+      <image:title>JAIHO SLOTS</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://my.yonogamenext.com/app/max-rummy</loc>
+    <lastmod>2026-12-30T12:48:04+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://res.cloudinary.com/rfzlezsq/image/upload/f_auto,q_auto,w_800/v1798607331/lw7q7lvb2u5wytquadgf.webp</image:loc>
+      <image:title>MAX RUMMY</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://my.yonogamenext.com/app/top-rummy</loc>
+    <lastmod>2026-12-30T12:44:19+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://res.cloudinary.com/rfzlezsq/image/upload/f_auto,q_auto,w_800/v1798607619/z10nhhbj2g6r4ph2ujo4.webp</image:loc>
+      <image:title>TOP RUMMY</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://my.yonogamenext.com/app/yn-777</loc>
+    <lastmod>2026-12-30T12:35:57+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://res.cloudinary.com/rfzlezsq/image/upload/f_auto,q_auto,w_800/v1798607954/t4qysriva6ipamdk8ol3.webp</image:loc>
+      <image:title>YN 777</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://my.yonogamenext.com/app/slots-spin</loc>
+    <lastmod>2026-12-30T12:34:33+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://res.cloudinary.com/rfzlezsq/image/upload/f_auto,q_auto,w_800/v1798608595/zecdszpbamuam8dlmj0k.webp</image:loc>
+      <image:title>SLOTS SPIN</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://my.yonogamenext.com/app/hindi-777</loc>
+    <lastmod>2026-12-30T12:32:05+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://res.cloudinary.com/rfzlezsq/image/upload/f_auto,q_auto,w_800/v1798609054/tq19w9wsydq3ksdguqdl.webp</image:loc>
+      <image:title>HINDI 777</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://my.yonogamenext.com/app/mbm-bet</loc>
+    <lastmod>2026-12-30T12:29:09+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://res.cloudinary.com/rfzlezsq/image/upload/f_auto,q_auto,w_800/v1798609344/qmiephsbbs0csan9tcmp.webp</image:loc>
+      <image:title>MBM BET</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://my.yonogamenext.com/app/yono-slots</loc>
+    <lastmod>2026-12-30T12:26:31+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://res.cloudinary.com/rfzlezsq/image/upload/f_auto,q_auto,w_800/v1798609626/mseirhuyt4tvxlfycaeg.webp</image:loc>
+      <image:title>YONO SLOTS</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://my.yonogamenext.com/app/abc-rummy</loc>
+    <lastmod>2026-12-30T12:24:09+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://res.cloudinary.com/rfzlezsq/image/upload/f_auto,q_auto,w_800/v1798610001/dturxbta0xpjpmnbdne2.webp</image:loc>
+      <image:title>ABC RUMMY</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://my.yonogamenext.com/app/jaiho-spin</loc>
+    <lastmod>2026-12-30T11:57:04+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://res.cloudinary.com/rfzlezsq/image/upload/f_auto,q_auto,w_800/v1798610388/vscejtst0qgdhkyqb7zg.webp</image:loc>
+      <image:title>JAIHO SPIN</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://my.yonogamenext.com/app/jeet-spin</loc>
+    <lastmod>2026-12-30T11:52:43+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://res.cloudinary.com/rfzlezsq/image/upload/f_auto,q_auto,w_800/v1798612600/wll7ry7rx11c5hxoxkyl.webp</image:loc>
+      <image:title>JEET SPIN</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://my.yonogamenext.com/app/game-rummy</loc>
-    <lastmod>2026-12-30T06:51:21+00:00</lastmod>
+    <lastmod>2026-12-30T11:50:19+00:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -12,112 +172,12 @@
   </url>
   <url>
     <loc>https://my.yonogamenext.com/app/jaiho-play</loc>
-    <lastmod>2026-12-30T06:44:25+00:00</lastmod>
+    <lastmod>2026-12-30T11:48:01+00:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
       <image:loc>https://res.cloudinary.com/rfzlezsq/image/upload/f_auto,q_auto,w_800/v1798612901/lftspxmze9wcv0qdh5ym.webp</image:loc>
       <image:title>JAIHO PLAY</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://my.yonogamenext.com/app/jeet-spin</loc>
-    <lastmod>2026-12-30T06:39:27+00:00</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://res.cloudinary.com/rfzlezsq/image/upload/f_auto,q_auto,w_800/v1798612600/wll7ry7rx11c5hxoxkyl.webp</image:loc>
-      <image:title>JEET SPIN</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://my.yonogamenext.com/app/jaiho-spin</loc>
-    <lastmod>2026-12-30T06:04:07+00:00</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://res.cloudinary.com/rfzlezsq/image/upload/f_auto,q_auto,w_800/v1798610388/vscejtst0qgdhkyqb7zg.webp</image:loc>
-      <image:title>JAIHO SPIN</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://my.yonogamenext.com/app/abc-rummy</loc>
-    <lastmod>2026-12-30T05:56:04+00:00</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://res.cloudinary.com/rfzlezsq/image/upload/f_auto,q_auto,w_800/v1798610001/dturxbta0xpjpmnbdne2.webp</image:loc>
-      <image:title>ABC RUMMY</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://my.yonogamenext.com/app/yono-slots</loc>
-    <lastmod>2026-12-30T05:51:05+00:00</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://res.cloudinary.com/rfzlezsq/image/upload/f_auto,q_auto,w_800/v1798609626/mseirhuyt4tvxlfycaeg.webp</image:loc>
-      <image:title>YONO SLOTS</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://my.yonogamenext.com/app/mbm-bet</loc>
-    <lastmod>2026-12-30T05:45:32+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://res.cloudinary.com/rfzlezsq/image/upload/f_auto,q_auto,w_800/v1798609344/qmiephsbbs0csan9tcmp.webp</image:loc>
-      <image:title>MBM BET</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://my.yonogamenext.com/app/hindi-777</loc>
-    <lastmod>2026-12-30T05:40:53+00:00</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://res.cloudinary.com/rfzlezsq/image/upload/f_auto,q_auto,w_800/v1798609054/tq19w9wsydq3ksdguqdl.webp</image:loc>
-      <image:title>HINDI 777</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://my.yonogamenext.com/app/slots-spin</loc>
-    <lastmod>2026-12-30T05:34:02+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://res.cloudinary.com/rfzlezsq/image/upload/f_auto,q_auto,w_800/v1798608595/zecdszpbamuam8dlmj0k.webp</image:loc>
-      <image:title>SLOTS SPIN</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://my.yonogamenext.com/app/yn-777</loc>
-    <lastmod>2026-12-30T05:24:03+00:00</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://res.cloudinary.com/rfzlezsq/image/upload/f_auto,q_auto,w_800/v1798607954/t4qysriva6ipamdk8ol3.webp</image:loc>
-      <image:title>YN 777</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://my.yonogamenext.com/app/top-rummy</loc>
-    <lastmod>2026-12-30T05:16:18+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://res.cloudinary.com/rfzlezsq/image/upload/f_auto,q_auto,w_800/v1798607619/z10nhhbj2g6r4ph2ujo4.webp</image:loc>
-      <image:title>TOP RUMMY</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://my.yonogamenext.com/app/max-rummy</loc>
-    <lastmod>2026-12-30T05:11:35+00:00</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://res.cloudinary.com/rfzlezsq/image/upload/f_auto,q_auto,w_800/v1798607331/lw7q7lvb2u5wytquadgf.webp</image:loc>
-      <image:title>MAX RUMMY</image:title>
     </image:image>
   </url>
   <url>
@@ -128,66 +188,6 @@
     <image:image>
       <image:loc>https://res.cloudinary.com/rfzlezsq/image/upload/f_auto,q_auto,w_800/v1798607044/yw1yk1ayd3fbghgw3bqp.webp</image:loc>
       <image:title>SPIN 777</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://my.yonogamenext.com/app/jaiho-slots</loc>
-    <lastmod>2026-12-30T05:02:42+00:00</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://res.cloudinary.com/rfzlezsq/image/upload/f_auto,q_auto,w_800/v1798606640/pssgffe548ady9ag9e6y.webp</image:loc>
-      <image:title>JAIHO SLOTS</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://my.yonogamenext.com/app/rumble-rummy</loc>
-    <lastmod>2026-12-30T04:45:05+00:00</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://res.cloudinary.com/rfzlezsq/image/upload/f_auto,q_auto,w_800/v1798605734/dmtj6synrmebf7trnnna.webp</image:loc>
-      <image:title>RUMBLE RUMMY</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://my.yonogamenext.com/app/jaiho-arcade</loc>
-    <lastmod>2026-12-30T04:40:18+00:00</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://res.cloudinary.com/rfzlezsq/image/upload/f_auto,q_auto,w_800/v1798605448/ecav4kbdcxyv6avuh72k.webp</image:loc>
-      <image:title>JAIHO ARCADE</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://my.yonogamenext.com/app/bingo-101</loc>
-    <lastmod>2026-12-30T04:35:55+00:00</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://res.cloudinary.com/rfzlezsq/image/upload/f_auto,q_auto,w_800/v1798605160/kok1t4hcuws3un7yqzma.webp</image:loc>
-      <image:title>BINGO 101</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://my.yonogamenext.com/app/123-rummy</loc>
-    <lastmod>2026-12-30T04:31:09+00:00</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://res.cloudinary.com/rfzlezsq/image/upload/f_auto,q_auto,w_800/v1798604910/krwvdbpec6wq7klyeu7w.webp</image:loc>
-      <image:title>123 RUMMY</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://my.yonogamenext.com/app/spin-crush</loc>
-    <lastmod>2026-12-30T04:27:05+00:00</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://res.cloudinary.com/rfzlezsq/image/upload/f_auto,q_auto,w_800/v1798604660/vju0zgf6v56hv3vw8nwu.webp</image:loc>
-      <image:title>SPIN CRUSH</image:title>
     </image:image>
   </url>
   <url>
