@@ -2,15 +2,15 @@
 <sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <sitemap>
     <loc>https://my.yonogamenext.com/sitemap-apps.xml</loc>
-    <lastmod>2027-01-02T10:04:05+00:00</lastmod>
+    <lastmod>2027-01-02T10:22:12+00:00</lastmod>
   </sitemap>
   <sitemap>
     <loc>https://my.yonogamenext.com/sitemap-categories.xml</loc>
-    <lastmod>2027-01-02T10:04:05+00:00</lastmod>
+    <lastmod>2027-01-02T11:19:41+00:00</lastmod>
   </sitemap>
   <sitemap>
     <loc>https://my.yonogamenext.com/sitemap-static.xml</loc>
-    <lastmod>2027-01-02T10:04:05+00:00</lastmod>
+    <lastmod>2027-01-02T11:19:41+00:00</lastmod>
   </sitemap>
   <sitemap>
     <loc>https://my.yonogamenext.com/sitemap-news.xml</loc>
@@ -18,6 +18,6 @@
   </sitemap>
   <sitemap>
     <loc>https://my.yonogamenext.com/sitemap-developers.xml</loc>
-    <lastmod>2027-01-01T16:41:29+00:00</lastmod>
+    <lastmod>2027-01-02T11:19:41+00:00</lastmod>
   </sitemap>
 </sitemapindex>

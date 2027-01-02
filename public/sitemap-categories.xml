@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://my.yonogamenext.com/categories</loc>
-    <lastmod>2027-01-02T10:04:05+00:00</lastmod>
+    <lastmod>2027-01-02T11:19:41+00:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.85</priority>
     <image:image>
@@ -12,7 +12,7 @@
   </url>
   <url>
     <loc>https://my.yonogamenext.com/new-apps</loc>
-    <lastmod>2027-01-02T10:04:05+00:00</lastmod>
+    <lastmod>2027-01-02T11:19:41+00:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.85</priority>
     <image:image>
@@ -22,27 +22,37 @@
   </url>
   <url>
     <loc>https://my.yonogamenext.com/category/yono-slots</loc>
-    <lastmod>2027-01-02T10:04:05+00:00</lastmod>
+    <lastmod>2027-01-02T11:19:41+00:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.85</priority>
     <image:image>
       <image:loc>https://res.cloudinary.com/rfzlezsq/image/upload/f_auto,q_auto,w_800/v1798302857/swru0gkb3yaubkids6pj.png</image:loc>
-      <image:title>YONO SLOTS CATOGARY | YonoGameNext</image:title>
+      <image:title>Android Reel Guides &amp; Safety | Yono Game Next</image:title>
     </image:image>
   </url>
   <url>
     <loc>https://my.yonogamenext.com/category/yono-card</loc>
-    <lastmod>2027-01-02T10:04:05+00:00</lastmod>
+    <lastmod>2027-01-02T11:19:41+00:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.85</priority>
     <image:image>
       <image:loc>https://res.cloudinary.com/rfzlezsq/image/upload/f_auto,q_auto,w_800/v1798306659/ui3henhnbtgynjmqay45.webp</image:loc>
-      <image:title>YonoGameNext - Yono Card</image:title>
+      <image:title>Rummy Rules &amp; Android Safety | Yono Game Next</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://my.yonogamenext.com/category/all-yono-apps</loc>
+    <lastmod>2027-01-02T11:19:41+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://res.cloudinary.com/rfzlezsq/image/upload/f_auto,q_auto,w_800/v1798343000/x94dstspmhes675xcpzn.webp</image:loc>
+      <image:title>Full Index &amp; Safety | Yono Game Next</image:title>
     </image:image>
   </url>
   <url>
     <loc>https://my.yonogamenext.com/category/general</loc>
-    <lastmod>2027-01-02T09:59:49+00:00</lastmod>
+    <lastmod>2027-01-02T11:19:41+00:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.85</priority>
     <image:image>
